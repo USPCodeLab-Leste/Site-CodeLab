@@ -1,204 +1,360 @@
 <!DOCTYPE html>
-<html lang="en">
+<html lang="pt-BR">
 
 <head>
     <meta charset="UTF-8">
     <meta name="viewport" content="width=device-width, initial-scale=1.0">
-    <title>USPCodeLab Each</title>
-    <link rel="stylesheet" href="./styles/main.css">
+    <title>CodeLab Leste | Tecnologia feita por estudantes da USP</title>
+    <meta name="description" content="Grupo de extensão de tecnologia da USP Leste. Criamos apps, jogos, oficinas e hackathons, e aprendemos no caminho.">
+    <meta name="theme-color" content="#ffffff">
+    <link rel="icon" type="image/svg+xml" href="./assets/icones/tubo-leste.svg">
+
+    <link rel="preload" href="./assets/fontes/fredoka-600.woff2" as="font" type="font/woff2" crossorigin>
+    <link rel="stylesheet" href="./styles/base.css">
+    <link rel="stylesheet" href="./styles/componentes.css">
+    <link rel="stylesheet" href="./styles/inicio.css">
+
+    <script src="./scripts/menu.js" defer></script>
+    <script src="./scripts/liquido.js" defer></script>
 </head>
 
 <body>
+    <a class="pular" href="#conteudo">Pular para o conteúdo</a>
 
-    <nav class="barra-navegacao">
-        <a href="#" class="item">
-            <div class="codelabLogo">
-                <img src="./assets/CodeLabBranco.svg" alt="Imagem CodeLab" class="logo">
-            </div>
-        </a>
-        <div class="barra-navegacao__links">
-            <a href="#" class="item">Eventos</a>
-            <a href="#footer" class="item">Processo seletivo</a>
-        </div>
-
-    </nav>
-
+    <!-- Cabeçalho: igual em todas as páginas -->
     <header class="cabecalho">
-        <div class="cabecalho__texto">
-            <h1 class="cabecalho__titulo"><span class="rosa">Code</span>Lab <span class="azul">Each</span></h1>
-            <p class="cabecalho__paragrafo__primeiro">Grupo de extensão universitário da Each que tem como </p>
-            <p class="cabecalho__paragrafo__segundo">objetivo facilitar o acesso ao conhecimento tecnológico.</p>
-        </div>
-        <div class="cabecalho__imagem">
-            <div class="box">
-                <img src="./assets/each-ucl-logo-white-updated.svg" alt="Logo CodeLab" class="cabecalho__imagem__logo">
-            </div>
+        <div class="cabecalho__barra">
+            <a class="cabecalho__logo" href="./index.html">
+                <img src="./assets/icones/logo-fundo-claro.svg" width="200" height="63" alt="CodeLab Leste, página inicial">
+            </a>
+
+            <button class="cabecalho__botao" type="button" aria-expanded="false" aria-controls="menu">
+                <span class="so-leitor">Menu</span>
+                <img class="cabecalho__icone-abrir" src="./assets/icones/menu.svg" width="32" height="32" alt="">
+                <img class="cabecalho__icone-fechar" src="./assets/icones/fechar.svg" width="32" height="32" alt="">
+            </button>
+
+            <nav class="menu" id="menu" aria-label="Principal">
+                <a class="menu__link menu__link--inicio" href="./index.html" aria-current="page">Início</a>
+                <a class="menu__link" href="./projetos.html">Projetos</a>
+                <a class="menu__link" href="./eventos.html">Eventos</a>
+                <a class="menu__link" href="./index.html#quem-somos">Quem somos</a>
+                <a class="botao menu__botao" href="./index.html#fazer-parte">Fazer parte</a>
+            </nav>
         </div>
     </header>
 
-    <main class="principal">
-        <section class="principal__apresentacao">
-            <div class="linha__coluna">
-                <div class="linha"></div>
-                <div class="linha"></div>
-            </div>
-            <div class="principal__apresentacao__main">
-                <div class="principal__apresentacao__info">
-                    <h2><span class="rosa">About us</span></h2>
-                    <p class="principal__apresentacao__info__paragrafo">O CodeLab é um grupo de extensão universitária
-                        dedicado a apoiar alunos e iniciantes no campo do desenvolvimento web. Nosso objetivo é ajudar os
-                        participantes a dar os primeiros passos em suas carreira no setor de tecnologia, proporcionando
-                        conhecimento, práticas e conexões fundamentais para o sucesso na área.
-                    </p>
+    <main id="conteudo">
+
+        <!-- Abertura -->
+        <section class="abertura">
+            <div class="abertura__texto">
+                <h1 class="titulo-pagina">Aqui a gente aprende fazendo.</h1>
+                <div class="abertura__apresentacao">
+                    <p class="texto-grande">Somos o grupo de extensão de tecnologia da USP Leste. Criamos apps, jogos, oficinas e hackathons, e aprendemos no caminho.</p>
+                    <div class="abertura__acoes">
+                        <a class="botao" href="./projetos.html">Ver projetos</a>
+                        <a class="botao botao--secundario" href="#fazer-parte">Fazer parte</a>
+                    </div>
                 </div>
-                <div class="principal__apresentacao__imagem">
-                    <img src="./assets/interhack 2.jpg" alt="Imagem do grupo CodeLab" class="logo__dev">
-                </div>
-            </div>
-            
-            <div class="linha__coluna inverso">
-                <div class="linha tipo-azul"></div>
-                <div class="linha tipo-azul"></div>
             </div>
 
+            <div class="abertura__retrato">
+                <div class="retrato">
+                    <img class="retrato__foto" src="./assets/imagens/turma-1280.webp"
+                        srcset="./assets/imagens/turma-640.webp 640w, ./assets/imagens/turma-1280.webp 1280w"
+                        sizes="(min-width: 1290px) 1038px, 82vw" width="1280" height="960" fetchpriority="high"
+                        alt="Integrantes do CodeLab Leste reunidos em uma sala da EACH, com o logo do grupo no telão">
+                    <img class="retrato__chave retrato__chave--esquerda" src="./assets/icones/chave-esquerda.svg" width="208" height="680" alt="">
+                    <img class="retrato__chave retrato__chave--direita" src="./assets/icones/chave-direita.svg" width="184" height="680" alt="">
+                </div>
+            </div>
         </section>
 
-        <section class="principal__trilha">
+        <!-- Quem somos: o líquido rosa. O scripts/liquido.js anima as ondas e as bolhas -->
+        <div class="liquido">
+            <span class="bolha bolha--1" aria-hidden="true"></span>
+            <span class="bolha bolha--2" aria-hidden="true"></span>
+            <span class="bolha bolha--3" aria-hidden="true"></span>
+            <span class="bolha bolha--4" aria-hidden="true"></span>
+            <span class="bolha bolha--5" aria-hidden="true"></span>
 
-            <section class="principal__trilha__devjourney">
-                <div class="container">
-                    <section class="principal__trilha__devjourney__info">
-                        <h2>Conheça nosso <span class="rosa">dev.Journey()</span></h2>
-                    </section>
-                    <section class="principal__trilha__devjourney__paragrafo">
-                        <p>O dev.journey() é uma jornada de 4 etapas, que visa aperfeiçoar o ensino na programação e
-                            conectar os alunos as empresas.</p>
-                    </section>
+            <picture class="liquido__entrada">
+                <source media="(min-width: 768px)" srcset="./assets/icones/onda-entrada-desktop.svg">
+                <img src="./assets/icones/onda-entrada-mobile.svg" alt="">
+            </picture>
+
+            <section class="quem-somos" id="quem-somos">
+                <h2 class="frase quem-somos__frase">Nosso trabalho é estimular a inovação dentro da USP e deixar o conhecimento em computação mais acessível.</h2>
+                <div class="quem-somos__pilares">
+                    <div class="pilar">
+                        <h3 class="subtitulo">Aprender fazendo</h3>
+                        <p>Construímos soluções de verdade, com engenharia de software e desenvolvimento web e mobile.</p>
+                    </div>
+                    <div class="pilar">
+                        <h3 class="subtitulo">Aprender junto</h3>
+                        <p>Um ambiente descontraído, feito por estudantes que querem criar projetos e evoluir em grupo.</p>
+                    </div>
+                    <div class="pilar">
+                        <h3 class="subtitulo">Portas abertas</h3>
+                        <p>Oficinas e hackathons para quem está começando, sem pré-requisito e sem pressão.</p>
+                    </div>
                 </div>
-
             </section>
 
-            <section class="principal__trilha__secao">
-                <section class="principal__trilha__info">
-                    <h3><span class="rosa">dev.learn()</span></h3>
-                    <p>Cursos sobre HTML, CSS, JavaScript, e outras tecnologias essenciais para quem deseja seguir na
-                        área de desenvolvimento web.</p>
-                </section>
-                <section class="principal__trilha__imagem">
-                    <img src="./assets/each-dev-learn-update.png" alt="Imagem do dev.learn()" class="logo__dev">
-                </section>
-            </section>
+            <picture class="liquido__saida">
+                <source media="(min-width: 768px)" srcset="./assets/icones/onda-saida-desktop.svg">
+                <img src="./assets/icones/onda-saida-mobile.svg" alt="">
+            </picture>
+        </div>
 
-            <div class="principal__trilha__seta">
-                <div class="seta primeira__seta"></div>
-                <div class="seta primeira__seta"></div>
-            </div>
-            <div class="principal__trilha__seta">
-                <div class="seta segunda__seta"></div>
-                <div class="seta segunda__seta"></div>
-            </div>
-            <div class="principal__trilha__seta">
-                <div class="seta terceira__seta"></div>
-                <div class="seta terceira__seta"></div>
+        <!-- Projetos -->
+        <section class="secao projetos" id="projetos">
+            <div class="secao__topo">
+                <div class="secao__titulo">
+                    <h2 class="titulo-secao">Projetos</h2>
+                    <p class="texto-grande">Todo o nosso código fica aberto no GitHub.</p>
+                </div>
+                <a class="botao botao--secundario so-desktop" href="./projetos.html">Ver todos os projetos</a>
             </div>
 
-            <section class="principal__trilha__secao" id="secao__invertida">
-                <section class="principal__trilha__imagem">
-                    <img src="./assets/each-dev-boost.svg" alt="Imagem do dev.boost()" class="logo__dev">
-                </section>
-                <section class="principal__trilha__info">
-                    <h3><span class="rosa">dev.boost()</span></h3>
-                    <p>Grupos avançados que participam de projetos de clientes externos ou da universidade.</p>
-                </section>
-            </section>
+            <article class="projeto projeto--hermes">
+                <div class="projeto__telas">
+                    <div class="janela">
+                        <div class="janela__moldura">
+                            <div class="janela__topo" aria-hidden="true">
+                                <span class="janela__aba">Hermes</span>
+                                <img class="janela__controles" src="./assets/icones/controles-janela.svg" width="76" height="16" alt="">
+                            </div>
+                            <div class="janela__barra" aria-hidden="true">
+                                <img src="./assets/icones/voltar.svg" width="22" height="22" alt="">
+                                <img src="./assets/icones/avancar.svg" width="22" height="22" alt="">
+                                <img src="./assets/icones/recarregar.svg" width="20" height="20" alt="">
+                                <span class="janela__endereco">portalhermes.app</span>
+                            </div>
+                            <img class="janela__tela" src="./assets/imagens/hermes-computador-1600.webp"
+                                srcset="./assets/imagens/hermes-computador-720.webp 720w, ./assets/imagens/hermes-computador-1600.webp 1600w"
+                                sizes="(min-width: 1440px) 800px, (min-width: 1024px) 55vw, 90vw" width="1600" height="1031" loading="lazy"
+                                alt="Hermes no computador, com artigos sobre matrícula, avaliações e conclusão de curso">
+                        </div>
+                    </div>
+                    <div class="celular">
+                        <img class="celular__tela" src="./assets/imagens/hermes-celular-460.webp"
+                            srcset="./assets/imagens/hermes-celular-240.webp 240w, ./assets/imagens/hermes-celular-460.webp 460w"
+                            sizes="(min-width: 1024px) 212px, 30vw" width="460" height="995" loading="lazy"
+                            alt="Hermes no celular, com os próximos eventos da EACH">
+                    </div>
+                </div>
+                <div class="projeto__texto">
+                    <h3 class="titulo-item">Hermes</h3>
+                    <p>O mural digital da EACH. Eventos, prazos e avisos das entidades em um lugar só, no navegador e no Android.</p>
+                    <p class="texto-forte">110 pessoas entraram com e-mail USP nas primeiras 24 horas.</p>
+                    <a class="botao projeto__botao" href="https://portalhermes.app" target="_blank" rel="noopener">Abrir o Hermes</a>
+                    <a class="perfil" href="https://www.instagram.com/portal.hermes.usp/" target="_blank" rel="noopener">
+                        <img src="./assets/icones/hermes.svg" width="44" height="44" alt="">
+                        <span><span class="perfil__nome">@portal.hermes.usp</span> no Instagram</span>
+                    </a>
+                </div>
+            </article>
 
-            <div class="principal__trilha__seta">
-                <div class="seta primeira__seta"></div>
-                <div class="seta primeira__seta"></div>
-            </div>
-            <div class="principal__trilha__seta">
-                <div class="seta segunda__seta"></div>
-                <div class="seta segunda__seta"></div>
-            </div>
-            <div class="principal__trilha__seta">
-                <div class="seta terceira__seta"></div>
-                <div class="seta terceira__seta"></div>
-            </div>
+            <article class="projeto projeto--devclicker">
+                <div class="projeto__telas">
+                    <div class="janela">
+                        <div class="janela__moldura">
+                            <div class="janela__topo" aria-hidden="true">
+                                <span class="janela__aba">DevClicker</span>
+                                <img class="janela__controles" src="./assets/icones/controles-janela.svg" width="76" height="16" alt="">
+                            </div>
+                            <div class="janela__barra" aria-hidden="true">
+                                <img src="./assets/icones/voltar.svg" width="22" height="22" alt="">
+                                <img src="./assets/icones/avancar.svg" width="22" height="22" alt="">
+                                <img src="./assets/icones/recarregar.svg" width="20" height="20" alt="">
+                                <span class="janela__endereco">github.com/USPCodeLab-Leste<span class="so-desktop">/Dev-Clicker-2.0</span></span>
+                            </div>
+                            <img class="janela__tela" src="./assets/imagens/devclicker-1600.webp"
+                                srcset="./assets/imagens/devclicker-720.webp 720w, ./assets/imagens/devclicker-1600.webp 1600w"
+                                sizes="(min-width: 1440px) 800px, (min-width: 1024px) 55vw, 90vw" width="1600" height="1031" loading="lazy"
+                                alt="DevClicker, com um computador no centro e a lista de melhorias para comprar ao lado">
+                        </div>
+                    </div>
+                </div>
+                <div class="projeto__texto">
+                    <h3 class="titulo-item">DevClicker</h3>
+                    <p>Um jogo em que cada clique no teclado vira uma linha de código. Compre LEDs, monitores e devs juniores para programar por você.</p>
+                    <p class="texto-forte">Quem ganhou o campeonato de 2026 passou de 10<sup>151</sup> linhas.</p>
+                    <a class="botao projeto__botao" href="./projetos.html#devclicker">Conhecer o jogo</a>
+                </div>
+            </article>
 
-            <section class="principal__trilha__secao">
-                <section class="principal__trilha__info">
-                    <h3><span class="rosa">dev.hack()</span></h3>
-                    <p>Hackathons onde os participantes devem apresentar uma solução inovadora e eficiente para
-                        problemas reais utilizando o seu conhecimento de tecnologia.</p>
-                </section>
-                <section class="principal__trilha__imagem">
-                    <img src="./assets/dev-hack.svg" alt="Imagem do dev.hack()" class="logo__dev">
-                </section>
-            </section>
-
-            <div class="principal__trilha__seta">
-                <div class="seta primeira__seta"></div>
-                <div class="seta primeira__seta"></div>
-            </div>
-            <div class="principal__trilha__seta">
-                <div class="seta segunda__seta"></div>
-                <div class="seta segunda__seta"></div>
-            </div>
-            <div class="principal__trilha__seta">
-                <div class="seta terceira__seta"></div>
-                <div class="seta terceira__seta"></div>
-            </div>
-
-            <section class="principal__trilha__secao" id="secao__invertida">
-                <section class="principal__trilha__imagem">
-                    <img src="./assets/dev-hire.svg" alt="Imagem do dev.hire()" class="logo__dev">
-                </section>
-                <section class="principal__trilha__info">
-                    <h3><span class="rosa">dev.network()</span></h3>
-                    <p> Conexão com empresas parceiras, recrutadores e profissionais da área, criando oportunidades para
-                        estágios e empregos.</p>
-                </section>
-            </section>
-
+            <a class="botao botao--secundario so-mobile" href="./projetos.html">Ver todos os projetos</a>
         </section>
 
-        <section class="principal__participar">
-            <h2 class="rosa principal__participar__titulo">Como participar?</h2>
-            <div class="principal__participar__info">
-                <p class="principal__participar__sub-titulo">O processo seletivo é simples:</p>
-                <p class="principal__participar__dedicacao">Basta possuir dedicação e paixão por tecnologia</p>
+        <!-- Eventos -->
+        <section class="secao eventos" id="eventos">
+            <div class="secao__topo">
+                <h2 class="titulo-secao">O que rolou em 2026</h2>
+                <a class="botao botao--secundario so-desktop" href="./eventos.html">Ver todos os eventos</a>
             </div>
-            <div>
-                <p class="principal__participar__paragrafo">Oferecemos todo o material de estudo necessário para dar os
-                    primeiros passos no mundo do desenvolvimento
-                    web. </p>
-                <p class="principal__participar__paragrafo">Após aquirir o conhecimento necessário, você será convidado
-                    a participar de desafios reais e necessidades
-                    distintas. Isso significa que o seu portfólio não será composto apenas por projetos acadêmicos ou
-                    simulados, mas por soluções desenvolvidas para problemas concretos. </p>
+
+            <article class="destaque">
+                <img class="destaque__foto" src="./assets/imagens/hackfools-1280.webp"
+                    srcset="./assets/imagens/hackfools-700.webp 700w, ./assets/imagens/hackfools-1280.webp 1280w"
+                    sizes="(min-width: 1440px) 780px, (min-width: 1024px) 55vw, 90vw" width="1280" height="960" loading="lazy"
+                    alt="Participantes e organização do HackFools 2026 posando juntos em uma sala de aula">
+                <div class="destaque__texto">
+                    <h3 class="titulo-item">HackFools 2026</h3>
+                    <p>O hackathon da USP para iniciantes, que a gente fez junto com o CodeLab IME. Um sábado inteiro para aprender, criar e se divertir.</p>
+                    <p class="texto-forte destaque__data"><time datetime="2026-08-15">15 de agosto</time>, no IME-USP</p>
+                </div>
+            </article>
+
+            <ul class="agenda">
+                <li class="agenda__item">
+                    <time class="titulo-item agenda__data" datetime="2026-08-13">13 ago</time>
+                    <div class="agenda__texto">
+                        <h3 class="subtitulo">Workshop: criando meu primeiro servidor</h3>
+                        <p>JavaScript na prática, do zero até o servidor no ar.</p>
+                    </div>
+                    <p class="agenda__local">EACH, Laboratório 6</p>
+                </li>
+                <li class="agenda__item">
+                    <time class="titulo-item agenda__data" datetime="2026-04-08">8 abr</time>
+                    <div class="agenda__texto">
+                        <h3 class="subtitulo">Lançamento do Hermes</h3>
+                        <p>O mural digital da EACH foi ao ar.</p>
+                    </div>
+                    <p class="agenda__local">portalhermes.app</p>
+                </li>
+                <li class="agenda__item">
+                    <time class="titulo-item agenda__data" datetime="2026-03-29">29 mar</time>
+                    <div class="agenda__texto">
+                        <h3 class="subtitulo">LifeSteal EACH</h3>
+                        <p>Um servidor de Minecraft só para alunos da USP, com prêmio para quem vencesse.</p>
+                    </div>
+                    <p class="agenda__local">Online</p>
+                </li>
+                <li class="agenda__item">
+                    <time class="titulo-item agenda__data" datetime="2026-03-06">6 mar</time>
+                    <div class="agenda__texto">
+                        <h3 class="subtitulo">Resultado do campeonato DevClicker</h3>
+                        <p>Um gift card de R$ 50 para quem gerou mais linhas de código.</p>
+                    </div>
+                    <p class="agenda__local">Online</p>
+                </li>
+            </ul>
+
+            <a class="botao botao--secundario so-mobile" href="./eventos.html">Ver todos os eventos</a>
+        </section>
+
+        <!-- Família CodeLab -->
+        <section class="secao familia">
+            <h2 class="titulo-secao">A família CodeLab está em três campi</h2>
+            <ul class="familia__unidades">
+                <li class="unidade">
+                    <img class="unidade__tubo" src="./assets/icones/tubo-leste.svg" width="112" height="154" alt="" loading="lazy">
+                    <div class="unidade__texto">
+                        <h3 class="subtitulo">CodeLab Leste</h3>
+                        <p>Na EACH-USP. É a nossa casa, de onde saíram o Hermes e o DevClicker.</p>
+                    </div>
+                </li>
+                <li class="unidade">
+                    <img class="unidade__tubo" src="./assets/icones/tubo-ime.svg" width="112" height="154" alt="" loading="lazy">
+                    <div class="unidade__texto">
+                        <h3 class="subtitulo">CodeLab IME</h3>
+                        <p>No IME-USP. De lá veio a Aurora, para planejar as disciplinas do curso.</p>
+                    </div>
+                </li>
+                <li class="unidade">
+                    <img class="unidade__tubo" src="./assets/icones/tubo-sanca.svg" width="112" height="154" alt="" loading="lazy">
+                    <div class="unidade__texto">
+                        <h3 class="subtitulo">CodeLab Sanca</h3>
+                        <p>Na USP São Carlos. Foi onde nasceu o Folki, para organizar a vida na faculdade.</p>
+                    </div>
+                </li>
+            </ul>
+        </section>
+
+        <!-- Fazer parte -->
+        <section class="fazer-parte" id="fazer-parte">
+            <div class="fazer-parte__conteudo">
+                <div class="fazer-parte__titulo">
+                    <h2 class="titulo-secao">Quer vestir a camisa?</h2>
+                    <p class="texto-grande">O processo seletivo tem três etapas.</p>
+                </div>
+
+                <div class="camisas">
+                    <img class="camisas__frente" src="./assets/imagens/camisa-frente-840.webp"
+                        srcset="./assets/imagens/camisa-frente-430.webp 430w, ./assets/imagens/camisa-frente-840.webp 840w"
+                        sizes="(min-width: 1024px) 420px, 55vw" width="840" height="879" loading="lazy"
+                        alt="Frente da camisa preta do CodeLab Leste">
+                    <img class="camisas__costas" src="./assets/imagens/camisa-costas-1060.webp"
+                        srcset="./assets/imagens/camisa-costas-536.webp 536w, ./assets/imagens/camisa-costas-1060.webp 1060w"
+                        sizes="(min-width: 1024px) 530px, 70vw" width="1060" height="1109" loading="lazy"
+                        alt="Costas da camisa, com uma ilustração rosa do CodeLab Leste">
+                </div>
+
+                <ol class="etapas">
+                    <li class="etapa">
+                        <span class="titulo-item etapa__numero" aria-hidden="true">1</span>
+                        <div>
+                            <h3 class="subtitulo">Inscrição</h3>
+                            <p>Você preenche o formulário quando as inscrições abrem.</p>
+                        </div>
+                    </li>
+                    <li class="etapa">
+                        <span class="titulo-item etapa__numero" aria-hidden="true">2</span>
+                        <div>
+                            <h3 class="subtitulo">Entrevista</h3>
+                            <p>Uma conversa individual, com uma dinâmica de até 10 minutos e perguntas sobre você.</p>
+                        </div>
+                    </li>
+                    <li class="etapa">
+                        <span class="titulo-item etapa__numero" aria-hidden="true">3</span>
+                        <div>
+                            <h3 class="subtitulo">Boas-vindas</h3>
+                            <p>Você conhece a galera, os projetos e como a gente se organiza.</p>
+                        </div>
+                    </li>
+                </ol>
+
+                <div class="fazer-parte__acao">
+                    <a class="botao" href="https://www.instagram.com/uspcodelableste/" target="_blank" rel="noopener">Avisos no Instagram</a>
+                    <p>As datas do próximo processo saem no @uspcodelableste.</p>
+                </div>
             </div>
         </section>
     </main>
 
-    <footer id="footer" class="rodape">
-        <section class="rodape__apresentacao">
-            <h2 class="rodape__titulo">Fique atento as princípais notícias!</h2>
-            <p class="rodape__paragrafo">Siga o CodeLab Each nas redes sociais!</p>
-
-            <div class="rodape__apresentacao__redes-sociais">
-                <a href="#" class="rodape__github">
-                    <img src="./assets/github.svg" alt="Link do Youtube CodeLab Each">
-                </a>
-                <a href="#" class="rodape__instagram">
-                    <img src="./assets/instagram.svg" alt="Link do Instagram CodeLab Each">
-                </a>
-                <a href="#" class="rodape__telegram">
-                    <img src="./assets/telegram.svg" alt="Link do Telegram CodeLab Each">
-                </a>
+    <!-- Rodapé: igual em todas as páginas -->
+    <footer class="rodape">
+        <div class="rodape__conteudo">
+            <div class="rodape__marca">
+                <img class="rodape__logo" src="./assets/icones/logo-fundo-escuro.svg" width="300" height="94" alt="CodeLab Leste" loading="lazy">
+                <p class="so-desktop">Grupo de extensão de tecnologia da USP Leste.</p>
             </div>
-        </section>
+            <div class="rodape__colunas">
+                <nav class="rodape__coluna" aria-label="Rodapé">
+                    <h2 class="subtitulo">Site</h2>
+                    <a href="./projetos.html">Projetos</a>
+                    <a href="./eventos.html">Eventos</a>
+                    <a href="./index.html#quem-somos">Quem somos</a>
+                    <a href="./index.html#fazer-parte">Fazer parte</a>
+                </nav>
+                <div class="rodape__coluna">
+                    <h2 class="subtitulo">Fale com a gente</h2>
+                    <a href="mailto:codelab-each@usp.br">codelab-each@usp.br</a>
+                    <a href="https://www.instagram.com/uspcodelableste/" target="_blank" rel="noopener">Instagram</a>
+                    <a href="https://github.com/USPCodeLab-Leste" target="_blank" rel="noopener">GitHub</a>
+                </div>
+                <address class="rodape__coluna">
+                    <h2 class="subtitulo">Onde estamos</h2>
+                    <span>EACH-USP</span>
+                    <span>Rua Arlindo Béttio, 1000</span>
+                    <span>Ermelino Matarazzo, São Paulo</span>
+                </address>
+            </div>
+        </div>
     </footer>
-
 </body>
 
 </html>
