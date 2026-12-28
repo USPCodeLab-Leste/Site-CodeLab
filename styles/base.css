@@ -1,0 +1,102 @@
+/* Base do site: fontes, cores, textos e utilitários.
+   Os valores vêm do Figma. Mude aqui e muda no site inteiro. */
+
+@font-face { font-family: "Fredoka"; font-weight: 500; font-display: swap; src: url("../assets/fontes/fredoka-500.woff2") format("woff2"); }
+@font-face { font-family: "Fredoka"; font-weight: 600; font-display: swap; src: url("../assets/fontes/fredoka-600.woff2") format("woff2"); }
+@font-face { font-family: "Hanken Grotesk"; font-weight: 400; font-display: swap; src: url("../assets/fontes/hanken-grotesk-400.woff2") format("woff2"); }
+@font-face { font-family: "Hanken Grotesk"; font-weight: 700; font-display: swap; src: url("../assets/fontes/hanken-grotesk-700.woff2") format("woff2"); }
+@font-face { font-family: "Fira Code"; font-weight: 500; font-display: swap; src: url("../assets/fontes/fira-code-500.woff2") format("woff2"); }
+
+:root {
+    /* Cores */
+    --rosa: #ff029e;
+    --rosa-medio: #ff44b7;
+    --rosa-claro: #ff87d0;
+    --rosa-nevoa: #ffe6f5;
+    --preto: #000000;
+    --branco: #ffffff;
+
+    /* Fontes */
+    --fonte-titulo: "Fredoka", "Trebuchet MS", sans-serif;
+    --fonte-texto: "Hanken Grotesk", "Segoe UI", Arial, sans-serif;
+    --fonte-codigo: "Fira Code", Consolas, monospace;
+
+    /* Tamanhos de texto: do celular (390px) ao computador (1440px) */
+    --tamanho-pagina: 3.25rem;
+    --tamanho-secao: clamp(2.5rem, 1.943rem + 2.286vw, 4rem);
+    --tamanho-item: clamp(1.75rem, 1.471rem + 1.143vw, 2.5rem);
+    --tamanho-frase: clamp(1.625rem, 1.3rem + 1.333vw, 2.5rem);
+    --tamanho-subtitulo: 1.5rem;
+    --tamanho-grande: clamp(1.3125rem, 1.266rem + 0.19vw, 1.4375rem);
+    --tamanho-corpo: 1.3125rem;
+    --tamanho-forte: 1.125rem;
+
+    /* Espaços */
+    --margem: 20px;
+    --largura: 1280px;
+}
+
+@media (min-width: 640px) {
+    :root {
+        --margem: clamp(40px, 5.555vw, 80px);
+        --tamanho-pagina: 4rem;
+    }
+}
+
+@media (min-width: 1024px) {
+    :root { --tamanho-pagina: clamp(4rem, 6.667vw, 6rem); }
+}
+
+*, *::before, *::after { box-sizing: border-box; }
+html { scroll-behavior: smooth; -webkit-text-size-adjust: 100%; text-size-adjust: 100%; }
+body, h1, h2, h3, p, ul, ol { margin: 0; }
+ul, ol { padding: 0; list-style: none; }
+img { display: block; max-width: 100%; }
+
+body {
+    background: var(--branco);
+    color: var(--preto);
+    font: 400 var(--tamanho-corpo) / 1.55 var(--fonte-texto);
+    overflow-x: clip;
+}
+
+a { color: inherit; }
+sup { font-size: 0.65em; line-height: 0; }
+
+:focus-visible { outline: 3px solid currentColor; outline-offset: 4px; border-radius: 6px; }
+
+/* Textos */
+.titulo-pagina, .titulo-secao, .titulo-item, .subtitulo { font-family: var(--fonte-titulo); font-weight: 600; }
+.titulo-pagina { font-size: var(--tamanho-pagina); line-height: 1; letter-spacing: -0.008em; text-wrap: balance; }
+.titulo-secao { font-size: var(--tamanho-secao); line-height: 1.05; letter-spacing: -0.005em; text-wrap: balance; }
+.titulo-item { font-size: var(--tamanho-item); line-height: 1.12; }
+.subtitulo { font-size: var(--tamanho-subtitulo); line-height: 1.2; }
+.frase { font: 500 var(--tamanho-frase) / 1.26 var(--fonte-titulo); }
+.texto-grande { font-size: var(--tamanho-grande); line-height: 1.52; }
+.texto-forte { font-size: var(--tamanho-forte); font-weight: 700; }
+
+/* Seções */
+.secao { padding: 72px max(var(--margem), (100% - var(--largura)) / 2); }
+.secao__topo { display: flex; align-items: center; justify-content: space-between; gap: 24px; }
+.secao__titulo { display: grid; gap: 10px; }
+
+@media (min-width: 1024px) {
+    .secao { padding-block: 112px; }
+    .secao__titulo { gap: 12px; }
+}
+
+/* Página que ainda não foi feita */
+.em-obras { display: grid; justify-items: start; gap: 24px; min-height: 60vh; align-content: center; }
+
+/* Utilitários */
+.so-leitor { position: absolute; width: 1px; height: 1px; overflow: hidden; clip-path: inset(50%); white-space: nowrap; }
+.pular { position: absolute; left: var(--margem); top: -100px; z-index: 30; background: var(--preto); color: var(--branco); padding: 12px 20px; border-radius: 0 0 14px 14px; }
+.pular:focus { top: 0; }
+
+@media (max-width: 1023.98px) { .so-desktop { display: none !important; } }
+@media (min-width: 1024px) { .so-mobile { display: none !important; } }
+
+@media (prefers-reduced-motion: reduce) {
+    html { scroll-behavior: auto; }
+    *, *::before, *::after { animation: none !important; transition: none !important; }
+}

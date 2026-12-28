@@ -1,0 +1,124 @@
+/* Peças que se repetem nas páginas: botão, cabeçalho, menu, janela, celular, perfil e rodapé */
+
+/* Botão */
+.botao {
+    display: inline-flex;
+    align-items: center;
+    justify-content: center;
+    min-height: 58px;
+    padding: 14px 24px;
+    border: 2.5px solid var(--preto);
+    border-radius: 14px;
+    background: var(--rosa);
+    color: var(--preto);
+    font: 700 1.125rem / 1.3 var(--fonte-texto);
+    text-align: center;
+    text-decoration: none;
+    transition: box-shadow 0.15s ease-out;
+}
+.botao--secundario { background: var(--branco); }
+.botao:hover { box-shadow: 4px 4px 0 var(--sombra-botao, var(--preto)); }
+.botao:active { box-shadow: none; }
+.botao:focus-visible { border-radius: 14px; }
+
+/* Perfil em rede social: logo redondo e o @ ao lado */
+.perfil { display: inline-flex; align-items: center; gap: 12px; font-size: var(--tamanho-forte); font-weight: 700; line-height: 1.3; text-decoration: none; }
+.perfil img { flex: none; border-radius: 50%; }
+.perfil__nome { text-decoration: underline; text-underline-offset: 3px; }
+.perfil:hover .perfil__nome { text-decoration-thickness: 3px; }
+
+/* Cabeçalho */
+.cabecalho { position: relative; z-index: 20; background: var(--branco); }
+.cabecalho__barra { display: flex; align-items: center; justify-content: space-between; height: 80px; padding-inline: max(var(--margem), (100% - var(--largura)) / 2); }
+.cabecalho__logo img { width: 156px; height: auto; }
+.cabecalho__botao { display: grid; place-items: center; width: 48px; height: 48px; margin-right: -8px; padding: 0; border: 0; background: none; color: inherit; cursor: pointer; }
+.cabecalho__icone-fechar { display: none; }
+
+/* Menu no celular: cobre a tela inteira abaixo da barra */
+.menu {
+    position: fixed;
+    inset: 80px 0 0;
+    display: flex;
+    flex-direction: column;
+    align-items: flex-start;
+    gap: 28px;
+    padding: 32px var(--margem) 40px;
+    background: var(--branco);
+    overflow-y: auto;
+    visibility: hidden;
+    opacity: 0;
+    transition: opacity 0.25s ease-out, visibility 0.25s;
+}
+.menu__link { font: 600 2.5rem / 1.06 var(--fonte-titulo); text-decoration: none; }
+.menu__botao { width: 100%; }
+
+.menu-aberto { overflow: hidden; }
+.menu-aberto .cabecalho { position: fixed; inset: 0 0 auto; }
+.menu-aberto .menu { visibility: visible; opacity: 1; }
+.menu-aberto .cabecalho__icone-abrir { display: none; }
+.menu-aberto .cabecalho__icone-fechar { display: block; }
+
+/* Sem JavaScript o menu aparece direto na página */
+@media (scripting: none) {
+    .cabecalho__botao { display: none; }
+    .cabecalho__barra { height: auto; flex-wrap: wrap; padding-block: 16px; }
+    .menu { position: static; visibility: visible; opacity: 1; padding-inline: 0; }
+}
+
+@media (min-width: 900px) {
+    .cabecalho__barra { height: 104px; }
+    .cabecalho__logo img { width: 200px; }
+    .cabecalho__botao { display: none; }
+    .menu { position: static; flex-direction: row; align-items: center; gap: 40px; padding: 0; overflow: visible; visibility: visible; opacity: 1; transition: none; }
+    .menu__link { padding-bottom: 6px; border-radius: 2px; font: 700 1.125rem / 1.55 var(--fonte-texto); background: linear-gradient(var(--rosa), var(--rosa)) 0 100% / 0 4px no-repeat; transition: background-size 0.2s ease-out; }
+    .menu__link:hover, .menu__link[aria-current="page"] { background-size: 100% 4px; }
+    .menu__link--inicio { display: none; }
+    .menu__botao { width: auto; }
+}
+
+/* Janela de navegador: os tamanhos acompanham a largura da janela */
+.janela { container-type: inline-size; }
+.janela__moldura {
+    --linha: 0.139em solid var(--preto);
+    display: flex;
+    flex-direction: column;
+    font-size: clamp(11.16px, 2.25cqi, 18px);
+    aspect-ratio: 800 / 624;
+    overflow: hidden;
+    border: 0.167em solid var(--preto);
+    border-radius: 1em;
+    padding: 0.167em;
+    background: var(--rosa);
+}
+.janela__topo { display: flex; align-items: center; justify-content: space-between; padding: 0.444em 1em 0 0.778em; border-bottom: var(--linha); }
+.janela__aba { padding: 0.5em 1.222em 0.5em 1em; border: var(--linha); border-bottom: 0; border-radius: 0.778em 0.778em 0 0; background: var(--rosa-claro); font-weight: 700; line-height: 1.55; }
+.janela__controles { width: 4.222em; height: auto; }
+.janela__barra { display: flex; align-items: center; gap: 0.667em; padding: 0.556em 0.889em; border-bottom: var(--linha); background: var(--rosa-claro); }
+.janela__barra img { width: 1.222em; height: auto; }
+.janela__barra img:nth-of-type(3) { width: 1.111em; }
+.janela__endereco { flex: 1; min-width: 0; padding: 0.467em 1.2em; overflow: hidden; border: 0.167em solid var(--preto); border-radius: 99px; background: var(--branco); font: 500 0.8333em / 1.4 var(--fonte-codigo); text-overflow: ellipsis; white-space: nowrap; }
+.janela__tela { flex: 1; width: 100%; min-height: 0; object-fit: cover; }
+
+/* Celular */
+.celular { position: relative; aspect-ratio: 230 / 477; border-radius: 15.4% / 7.42%; background: var(--preto); }
+.celular__tela { position: absolute; inset: 1.86% 3.85%; width: 92.3%; height: 96.28%; border-radius: 12.5% / 5.78%; object-fit: cover; }
+
+/* Rodapé */
+.rodape { background: var(--preto); color: var(--branco); }
+.rodape__conteudo { display: grid; gap: 44px; padding: 56px max(var(--margem), (100% - var(--largura)) / 2); }
+.rodape__logo { width: 240px; height: auto; }
+.rodape__colunas { display: grid; gap: 44px; }
+.rodape__coluna { display: grid; justify-items: start; align-content: start; gap: 12px; font-style: normal; }
+.rodape__coluna a { text-decoration: none; }
+.rodape__coluna a:hover { text-decoration: underline; text-underline-offset: 4px; }
+
+@media (min-width: 640px) {
+    .rodape__colunas { grid-template-columns: repeat(auto-fit, minmax(220px, auto)); justify-content: start; }
+}
+
+@media (min-width: 1200px) {
+    .rodape__conteudo { grid-template-columns: 300px auto; justify-content: space-between; padding-block: 88px; }
+    .rodape__marca { display: grid; gap: 24px; align-content: start; }
+    .rodape__logo { width: 300px; }
+    .rodape__colunas { grid-template-columns: repeat(3, auto); gap: 80px; }
+}
