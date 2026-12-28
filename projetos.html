@@ -1,0 +1,87 @@
+<!DOCTYPE html>
+<html lang="pt-BR">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Projetos | CodeLab Leste</title>
+    <meta name="description" content="Os projetos do CodeLab Leste: Hermes, DevClicker e mais.">
+    <meta name="robots" content="noindex">
+    <meta name="theme-color" content="#ffffff">
+    <link rel="icon" type="image/svg+xml" href="./assets/icones/tubo-leste.svg">
+
+    <link rel="preload" href="./assets/fontes/fredoka-600.woff2" as="font" type="font/woff2" crossorigin>
+    <link rel="stylesheet" href="./styles/base.css">
+    <link rel="stylesheet" href="./styles/componentes.css">
+
+    <script src="./scripts/menu.js" defer></script>
+</head>
+
+<body>
+    <a class="pular" href="#conteudo">Pular para o conteúdo</a>
+
+    <!-- Cabeçalho: igual em todas as páginas -->
+    <header class="cabecalho">
+        <div class="cabecalho__barra">
+            <a class="cabecalho__logo" href="./index.html">
+                <img src="./assets/icones/logo-fundo-claro.svg" width="200" height="63" alt="CodeLab Leste, página inicial">
+            </a>
+
+            <button class="cabecalho__botao" type="button" aria-expanded="false" aria-controls="menu">
+                <span class="so-leitor">Menu</span>
+                <img class="cabecalho__icone-abrir" src="./assets/icones/menu.svg" width="32" height="32" alt="">
+                <img class="cabecalho__icone-fechar" src="./assets/icones/fechar.svg" width="32" height="32" alt="">
+            </button>
+
+            <nav class="menu" id="menu" aria-label="Principal">
+                <a class="menu__link menu__link--inicio" href="./index.html">Início</a>
+                <a class="menu__link" href="./projetos.html" aria-current="page">Projetos</a>
+                <a class="menu__link" href="./eventos.html">Eventos</a>
+                <a class="menu__link" href="./index.html#quem-somos">Quem somos</a>
+                <a class="botao menu__botao" href="./index.html#fazer-parte">Fazer parte</a>
+            </nav>
+        </div>
+    </header>
+
+    <main id="conteudo">
+        <!-- Página ainda não desenvolvida. O desenho está no Figma, na tela "Projetos" -->
+        <section class="secao em-obras">
+            <h1 class="titulo-pagina">Projetos</h1>
+            <p class="texto-grande">Esta página está sendo feita. Enquanto isso, nosso código está no <a href="https://github.com/USPCodeLab-Leste" target="_blank" rel="noopener">GitHub</a>.</p>
+            <a class="botao" href="./index.html">Voltar para o início</a>
+        </section>
+    </main>
+
+    <!-- Rodapé: igual em todas as páginas -->
+    <footer class="rodape">
+        <div class="rodape__conteudo">
+            <div class="rodape__marca">
+                <img class="rodape__logo" src="./assets/icones/logo-fundo-escuro.svg" width="300" height="94" alt="CodeLab Leste" loading="lazy">
+                <p class="so-desktop">Grupo de extensão de tecnologia da USP Leste.</p>
+            </div>
+            <div class="rodape__colunas">
+                <nav class="rodape__coluna" aria-label="Rodapé">
+                    <h2 class="subtitulo">Site</h2>
+                    <a href="./projetos.html">Projetos</a>
+                    <a href="./eventos.html">Eventos</a>
+                    <a href="./index.html#quem-somos">Quem somos</a>
+                    <a href="./index.html#fazer-parte">Fazer parte</a>
+                </nav>
+                <div class="rodape__coluna">
+                    <h2 class="subtitulo">Fale com a gente</h2>
+                    <a href="mailto:codelab-each@usp.br">codelab-each@usp.br</a>
+                    <a href="https://www.instagram.com/uspcodelableste/" target="_blank" rel="noopener">Instagram</a>
+                    <a href="https://github.com/USPCodeLab-Leste" target="_blank" rel="noopener">GitHub</a>
+                </div>
+                <address class="rodape__coluna">
+                    <h2 class="subtitulo">Onde estamos</h2>
+                    <span>EACH-USP</span>
+                    <span>Rua Arlindo Béttio, 1000</span>
+                    <span>Ermelino Matarazzo, São Paulo</span>
+                </address>
+            </div>
+        </div>
+    </footer>
+</body>
+
+</html>
